@@ -1,0 +1,43 @@
+# Data files
+data/raw/
+data/*.csv
+data/*.parquet
+
+# Model files
+models/*.cbm
+
+# Graph and cache
+graphs/
+vrp/*.pkl
+cache/
+
+# Reports
+reports/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
